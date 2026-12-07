@@ -12,7 +12,7 @@ do not duplicate them in tool-specific files.
 | Golden Rule explanation, correction, or review | [Index](golden-rules/docs/INDEX.md), the canonical lesson, and the [Golden Rules Trainer](golden-rules/skills/golden-rules-english-trainer/SKILL.md) |
 | Golden Rule authoring or content revision | Above, plus the [Content Standard](golden-rules/docs/CONTENT_STANDARD.md) and [Publishing Policy](docs/PUBLISHING_POLICY.md) |
 | Golden Rule note, layout, or Markdown formatting | [Presentation skill](golden-rules/skills/golden-rules-presentation/SKILL.md) and its [reference layouts](golden-rules/skills/golden-rules-presentation/references/lesson-layouts.md) |
-| Golden Rules exercise or grading | Trainer and its [text quiz contract](golden-rules/skills/golden-rules-english-trainer/references/text_quiz.md); keep practice live |
+| Golden Rules exercise or grading | [Quiz skill](golden-rules/skills/golden-rules-quiz/SKILL.md) for lesson selection and interaction, Trainer for grammar and grading. Keep practice live. |
 | Basic Grammar in Use unit | [Edition 04 guide](grammar-in-use/basic/edition-04/README.md) and the [Publishing Policy](docs/PUBLISHING_POLICY.md); do not use the Golden Rules Trainer as the book-unit workflow |
 
 Read the applicable skill file directly if the current tool does not discover

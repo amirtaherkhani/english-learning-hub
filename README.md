@@ -7,7 +7,15 @@ A Persian-first, modular English learning knowledge base.
 
 Golden Rules maintains separate lesson, skill, and documentation directories. Basic Grammar in Use keeps numbered units directly inside its edition directory, such as `edition-04/01/`. Live questions, answers, and scores are never committed.
 
-The [Golden Rules Trainer](golden-rules/skills/golden-rules-english-trainer/SKILL.md) is available as a repository skill in Codex through `.agents/skills/`. It supports detailed Persian grammar lessons and text-chat practice; native ChatGPT interfaces can also use interactive exercises with preloaded sets and controls. No external exercise service is required.
+The [Golden Rules Trainer](golden-rules/skills/golden-rules-english-trainer/SKILL.md) teaches grammar in Persian. The [Quiz skill](golden-rules/skills/golden-rules-quiz/SKILL.md) builds fresh exercises from the selected lessons. Native controls depend on the current chat.
+
+## Start a quiz
+
+In Codex, ask for `Quiz GR-025`. In a ChatGPT conversation with GitHub access, start with this request.
+
+> Read and follow golden-rules/skills/golden-rules-quiz/SKILL.md from amirtaherkhani/english-learning-hub on main. Quiz GR-025 on still vs. yet at A2. Give one multiple-choice item, then one typed sentence. Use native interactive controls only. Give brief Persian feedback after each submission.
+
+Use `New Set` for fresh items or `Reset` to repeat the current set.
 
 ## AI project instructions
 
