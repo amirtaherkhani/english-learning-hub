@@ -28,7 +28,7 @@ metadata:
 
 ## Complete lesson and note output
 
-- Use the companion [Golden Rules Presentation skill](../golden-rules-presentation/SKILL.md) for final lesson layout. It governs table-first Markdown and optional browser previews, not lesson content or quiz behavior.
+- Use the companion [Golden Rules Presentation skill](../golden-rules-presentation/SKILL.md) for final lesson layout. It governs table-first Markdown, not lesson content or quiz behavior.
 
 - For a complete explanation or a request to document a Golden Rule, read the
   canonical lesson and check neighboring rules before writing. Follow the

@@ -1,6 +1,6 @@
 ---
 name: golden-rules-presentation
-description: Format existing or newly prepared Golden Rules (GR-NNN) lessons and notes in Persian–English Markdown, with readable comparison tables, RTL/LTR separation, and an optional tested interactive HTML preview. Use for lesson presentation only; the trainer owns grammar, practice, and grading.
+description: Format existing or newly prepared Golden Rules (GR-NNN) lessons and notes in Persian–English Markdown, with readable comparison tables, RTL/LTR separation. Use for lesson presentation only; the trainer owns grammar, practice, and grading.
 ---
 
 # Golden Rules Presentation
@@ -34,30 +34,5 @@ content. Keep short explanations short when no complete lesson was requested.
   samples and narrow widths before declaring visual QA passed. If the table
   is unsupported or unreadable, use compact labeled rows with both languages
   on the same row where feasible, preserving the same information.
-- Do not rely on raw HTML, collapsible blocks, scripts, or simulated buttons
-  in chat Markdown. Do not wrap English and Persian together to force direction.
-
-## Optional: interactive HTML preview
-
-Use only when the user requests interactive presentation or the agreed
-presentation materially benefits from it (e.g. section navigation or expandable
-comparisons), and the current Codex surface has a usable browser preview.
-[OpenAI's Codex guide](https://cdn.openai.com/pdf/8a9f00cf-d379-4e20-b06f-dd7ba5196a11/OAI_WhitePaper_Codex-maxxing26.pdf#page=25)
-documents HTML artifacts in the in-app browser; this is distinct from chat
-rendering and does not prove that a particular session supports it.
-
-- Use a separate self-contained local HTML artifact with no external assets,
-  network requests, accounts, or persistent state. Keep Markdown available as
-  the canonical readable output. Do not turn this into a deployed site.
-- Use `lang="fa" dir="rtl"` for Persian and `lang="en" dir="ltr"` for English
-  blocks or isolated inline spans. Use semantic headings and tables, meaningful
-  labels, native keyboard-accessible controls, and visible focus. Keep the core
-  lesson available even if optional controls fail.
-- Open the preview in the supported browser and verify section navigation or
-  disclosure, keyboard use, narrow-width reading, and one or more mixed-direction
-  examples with numbers and punctuation. If the preview or controls are
-  unavailable or unverified, deliver Markdown and say so. Never claim inline
-  chat controls are available merely because a browser preview can run them.
-- This presentation mode does not implement quizzes, collect answers, grade,
-  or save learner data. Do not bundle live exercises or answer keys into
-  a repository artifact.
+- Use Markdown only. Do not generate HTML artifacts, browser previews, scripts,
+  or simulated buttons. Do not wrap English and Persian together to force direction.
