@@ -50,7 +50,7 @@ A learner-facing answer to a narrow question may omit irrelevant sections. Do no
 
 ```text
 [Correctness label] — [brief status]
-[Corrected English sentence, when needed]
+[Corrected English sentence only on Show Answer after submission]
 [Short Persian explanation]
 Golden Rule: [specific rule that addresses this error]
 ```

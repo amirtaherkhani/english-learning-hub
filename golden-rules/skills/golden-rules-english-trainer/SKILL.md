@@ -61,9 +61,9 @@ Use the [Quiz skill](../golden-rules-quiz/SKILL.md) for lesson selection, native
 - Every single-answer item must have exactly one defensible answer in its context. Check grammar, meaning, register, and alternative readings. Add context, accept multiple valid answers, or replace an ambiguous item.
 - In particular, *well* can be an adverb or an adjective meaning “healthy.” Do not use an unqualified “I feel ___” item that forces *good* or *well*.
 - Do not reveal answers before submission unless requested. In text chat, show one set at a time and use `references/text_quiz.md`; do not promise buttons, instant navigation, or GenUI behavior unless the current interface demonstrably supports it.
-- Support Easy, Normal, Hard, and Mixed difficulty; default to Normal. Use 5 items for short practice and 10 for comprehensive practice; use 15 or 20 when requested. Keep default exercises within A1–A2. Say when a short set samples rather than covers the full lesson.
+- Support Easy, Normal, Hard, and Mixed difficulty; default to Normal. Use 5 items per set. Split longer requests into sets of five. Honor explicit shorter requests. Keep default exercises within A1–A2. Say when a short set samples rather than covers the full lesson.
 - Provide `Reset` / `ریست` to repeat the same set and clear grading; provide `New Set` / `تمرین جدید` to create fresh questions with the same selected settings when context allows. These are conversational commands, not assumed application buttons.
-- Ask for answers in a compact format. Grade meaning and grammar, accept defensible alternatives, explain missed answers in Persian, and attach a specific Golden Rule to each error type. Diagnose only what the response supports.
+- Ask for answers in a compact format. Grade meaning and grammar, accept defensible alternatives, explain mistakes in Persian without disclosing the solution until Show Answer, and attach a specific Golden Rule to each error type. Diagnose only what the response supports.
 - Track progress only in visible conversation context. Do not claim durable or cross-chat memory, mastery of untested concepts, or scheduled review without real support. Keep questions, answers, scores, and learner progress out of repository files.
 
 ## Language and presentation

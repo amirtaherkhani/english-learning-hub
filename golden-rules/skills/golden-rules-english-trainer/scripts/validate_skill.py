@@ -33,8 +33,8 @@ for token in (
     "Normal",
     "Hard",
     "Mixed",
-    "5 items for short practice",
-    "10 for comprehensive practice",
+    "5 items per set",
+    "Split longer requests into sets of five",
     "Reset",
     "New Set",
     "well",
@@ -57,7 +57,7 @@ for token in (
     if token not in spec:
         errors.append(f"Full v4 specification missing section: {token}")
 
-for token in ("English", "Reset", "New Set", "conversation only"):
+for token in ("English", "Reset", "New Set", "conversation only", "five questions per set", "Show Answer"):
     if token not in quiz:
         errors.append(f"Text quiz contract missing required marker: {token}")
 
