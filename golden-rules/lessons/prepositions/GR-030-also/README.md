@@ -1,24 +1,38 @@
 # GR-030 — ALSO / TOO / AS WELL
 
-**Category:** prepositions
+`Category:` prepositions
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> also معمولاً وسط جمله؛ too/as well آخر جمله؛ منفی «هم نه» → either
+also معمولاً وسط جمله؛ too/as well آخر جمله؛ منفی «هم نه» → either
 
-## مثال‌های روزمره
+---
 
-- **I also work here.** — من هم اینجا کار می‌کنم.
-- **I work here too.** — من هم اینجا کار می‌کنم.
-- **I work here as well.** — من هم اینجا کار می‌کنم.
-- **I don't know either.** — من هم نمی‌دانم.
+## ۲. فرمول و جایگاه
 
-برای پاسخ‌های کوتاه «من هم / من هم نه» و فرق **Me too / Me neither / Me either**، [GR-044](../../everyday-expressions/GR-044-me-too-me-neither-me-either/README.md) را ببین.
+`subject + also + verb • be + also • clause + too/as well`
 
-## نکتهٔ ساختاری
+---
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+## ۳. مثال‌ها بر اساس کاربرد
 
-## تمرین زنده
+### افزودن و موافقت
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+- من هم اینجا کار می‌کنم. / `I also work here.`
+- من هم اینجا کار می‌کنم. / `I work here too.`
+- من هم اینجا کار می‌کنم. / `I work here as well.`
+- من هم نمی‌دانم. / `I don't know either.`
+
+برای پاسخ‌های کوتاه «من هم / من هم نه» و فرق `Me too / Me neither / Me either`، [GR-044](../../everyday-expressions/GR-044-me-too-me-neither-me-either/README.md) را ببین.
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«من هم آماده‌ام» / `I'm also ready.` قید معمولاً بعد از فعل ربطی می‌آید. برای «من هم آماده نیستم» / `I'm not ready either.`
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+also معمولاً وسط جمله؛ too/as well آخر جمله؛ منفی «هم نه» → either

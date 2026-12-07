@@ -1,29 +1,37 @@
 # GR-020 — WANT SOMETHING DONE
 
-- **Category:** verb-patterns
-- **Level:** A2–B1 (indicative)
+- `Category:` verb-patterns
+- `Level:` A2–B1 (indicative)
 
-## قانون طلایی و کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> می‌خواهم چیزی انجام شود → want+object+to be+V3؛ سرویس گرفتن → want to get+object+V3
+می‌خواهم چیزی انجام شود → want+object+to be+V3؛ سرویس گرفتن → want to get+object+V3
 
-## فرمول
+---
+
+## ۲. فرمول و جایگاه
 
 `want+object+to be+V3; want to get+object+V3`
 
-## مثال‌های واقعی
+---
 
-- **I want my car to be washed.** — می‌خواهم ماشینم شسته شود.
-- **I want to get my car washed.** — می‌خواهم بدهم ماشینم را بشویند.
-- **I want my phone repaired.** — می‌خواهم گوشیم تعمیر شود.
-- **I want to clean it myself.** — می‌خواهم خودم تمیزش کنم.
+## ۳. مثال‌ها بر اساس کاربرد
 
-## دام‌ها و نکات
+### نتیجه و مجری
 
-- ترجمهٔ کلمه‌به‌کلمهٔ فارسی همیشه ساختار طبیعی انگلیسی نمی‌دهد.
-- زمان فعل و شکل V1/V2/V3 را با توجه به ساختار کامل جمله بررسی کن.
-- هنگام کاربردهای نزدیک، معنی دقیق و بافت جمله را ملاک قرار بده.
+- می‌خواهم ماشینم شسته شود. / `I want my car to be washed.`
+- می‌خواهم بدهم ماشینم را بشویند. / `I want to get my car washed.`
+- می‌خواهم گوشیم تعمیر شود. / `I want my phone repaired.`
+- می‌خواهم خودم تمیزش کنم. / `I want to clean it myself.`
 
-## تمرین
+---
 
-تمرین‌ها توسط Golden Rules English Trainer به‌صورت زنده تولید می‌شوند؛ سؤال‌ها، پاسخ‌ها و نمرات در مخزن ذخیره نمی‌شوند.
+## ۴. تفاوت‌ها و دام‌ها
+
+«می‌خواهم گوشی‌ام تعمیر شود» را کوتاه هم می‌گوییم. / `I want my phone repaired.` در `want + object + V3` نتیجه مهم است. برای انجام کار توسط خودت از `want to + V1` استفاده کن.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+می‌خواهم چیزی انجام شود → want+object+to be+V3؛ سرویس گرفتن → want to get+object+V3

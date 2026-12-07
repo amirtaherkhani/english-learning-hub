@@ -1,34 +1,17 @@
 # GR-004 — قانون BE
 
-- **Category:** tenses
-- **Level:** A2–B1 (indicative)
+- `Category:` tenses
+- `Level:` A2–B1 (indicative)
 
-## قانون طلایی و کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> وضعیت و بودن → BE؛ تغییر وضعیت → GET/BECOME
+وضعیت و بودن → BE؛ تغییر وضعیت → GET/BECOME
 
-## فرمول
+---
+
+## ۲. فرمول و جایگاه
 
 `am/is/are; was/were; will be; has/have been`
-
-## مثال‌های واقعی
-
-- **I'm tired.** — خسته‌ام.
-- **I was busy.** — سرم شلوغ بود.
-- **I'll be ready.** — آماده می‌شوم.
-- **She has been ill.** — بیمار بوده است.
-
-## دام‌ها و نکات
-
-- ترجمهٔ کلمه‌به‌کلمهٔ فارسی همیشه ساختار طبیعی انگلیسی نمی‌دهد.
-- زمان فعل و شکل V1/V2/V3 را با توجه به ساختار کامل جمله بررسی کن.
-- هنگام کاربردهای نزدیک، معنی دقیق و بافت جمله را ملاک قرار بده.
-
-## تمرین
-
-تمرین‌ها توسط Golden Rules English Trainer به‌صورت زنده تولید می‌شوند؛ سؤال‌ها، پاسخ‌ها و نمرات در مخزن ذخیره نمی‌شوند.
-
-## Deep dive — BE vs GET / BECOME, active, passive, and continuous
 
 ### Persian decision code
 
@@ -54,34 +37,51 @@
 | Past perfect | had been | I had been ready for hours before they arrived. |
 | Modal | modal + be | I might be late. |
 
+---
+
+## ۳. مثال‌ها بر اساس کاربرد
+
+### وضعیت و زمان
+
+- خسته‌ام. / `I'm tired.`
+- سرم شلوغ بود. / `I was busy.`
+- آماده خواهم بود. / `I'll be ready.`
+- بیمار بوده است. / `She has been ill.`
+
 ### BE as a main verb (state, identity, location)
 
-- **I'm tired.** — خسته‌ام.
-- **She is an engineer.** — او مهندس است.
-- **We're at home.** — خانه هستیم.
-- **I'll be ready tomorrow.** — فردا آماده خواهم بود.
+- خسته‌ام. / `I'm tired.`
+- او مهندس است. / `She is an engineer.`
+- خانه هستیم. / `We're at home.`
+- فردا آماده خواهم بود. / `I'll be ready tomorrow.`
 
 ### BE as an auxiliary
 
-- **I'm cleaning the house.** — دارم خانه را تمیز می‌کنم. (active continuous)
-- **The house is cleaned every week.** — خانه هر هفته تمیز می‌شود. (simple passive)
-- **The house is being cleaned.** — خانه دارد تمیز می‌شود. (continuous passive)
-- **The house has been cleaned.** — خانه تمیز شده است. (perfect passive)
-- **The house will be cleaned.** — خانه تمیز خواهد شد. (future passive)
+- دارم خانه را تمیز می‌کنم. (active continuous) / `I'm cleaning the house.`
+- خانه هر هفته تمیز می‌شود. (simple passive) / `The house is cleaned every week.`
+- خانه دارد تمیز می‌شود. (continuous passive) / `The house is being cleaned.`
+- خانه تمیز شده است. (perfect passive) / `The house has been cleaned.`
+- خانه تمیز خواهد شد. (future passive) / `The house will be cleaned.`
 
 ### Modal + BE and TO BE
 
-- **I will work.** — کار خواهم کرد.
-- **I will be working.** — در حال کار خواهم بود.
-- **I will be ready.** — آماده خواهم بود.
-- **It must be repaired.** — باید تعمیر شود.
-- **I want to be ready.** — می‌خواهم آماده باشم.
-- **I need to be there.** — لازم است آنجا باشم.
-- **I want to work.** — می‌خواهم کار کنم؛ بدون be.
+- کار خواهم کرد. / `I will work.`
+- در حال کار خواهم بود. / `I will be working.`
+- آماده خواهم بود. / `I will be ready.`
+- باید تعمیر شود. / `It must be repaired.`
+- می‌خواهم آماده باشم. / `I want to be ready.`
+- لازم است آنجا باشم. / `I need to be there.`
+- می‌خواهم کار کنم؛ بدون be. / `I want to work.`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+برای «آماده‌ای؟» خود فعل را جلو بیاور. / `Are you ready?` برای منفی بعدش `not` بگذار. / `I'm not ready.`
 
 ### When BE is not used
 
-| Incorrect | Correct | Why |
+| ✘ نادرست | ✔ درست | Why |
 |---|---|---|
 | I am work every day. | I work every day. | Present simple active action. |
 | I was went home. | I went home. | Past simple active action. |
@@ -92,21 +92,21 @@
 
 ### The three meanings of BEEN
 
-- **I've been sick.** — مریض بوده‌ام: have been + state.
-- **I've been working.** — مدتی است کار می‌کنم: have been + V-ing.
-- **It has been repaired.** — تعمیر شده است: has been + V3 (passive).
+- مریض بوده‌ام: have been + state. / `I've been sick.`
+- مدتی است کار می‌کنم: have been + V-ing. / `I've been working.`
+- تعمیر شده است: has been + V3 (passive). / `It has been repaired.`
 
 ### Contrast: BE vs GET / BECOME
 
-- **I'm tired.** — خسته‌ام (state).
-- **I got tired.** — خسته شدم (change).
-- **She is rich.** — او پولدار است.
-- **She became rich.** — او پولدار شد.
-- **It is cold.** — هوا سرد است.
-- **It got cold.** — هوا سرد شد.
+- خسته‌ام (state). / `I'm tired.`
+- خسته شدم (change). / `I got tired.`
+- او پولدار است. / `She is rich.`
+- او پولدار شد. / `She became rich.`
+- هوا سرد است. / `It is cold.`
+- هوا سرد شد. / `It got cold.`
 
-### Five-second memory code
+---
 
-> **حالت = BE؛ تغییر حالت = GET/BECOME؛ در جریان = BE + V-ing؛ مجهول = BE + V3؛ انجام شدهٔ مجهول = HAVE BEEN + V3.**
+## ۵. تصمیم پنج‌ثانیه‌ای
 
-This lesson updates existing GR-004 rather than creating a duplicate. Live exercises and results are never saved in GitHub.
+**حالت = BE؛ تغییر حالت = GET/BECOME؛ در جریان = BE + V-ing؛ مجهول = BE + V3؛ انجام شدهٔ مجهول = HAVE BEEN + V3.**

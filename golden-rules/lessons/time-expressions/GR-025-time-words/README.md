@@ -1,27 +1,16 @@
 # GR-025 — NOW / YET / STILL / ALREADY / JUST
 
-**Category:** time-expressions
+`Category:` time-expressions
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> هنوز ادامه دارد → still؛ هنوز انجام نشده → yet؛ دیگه انجام شده → already؛ تازه → just
+هنوز ادامه دارد → still؛ هنوز انجام نشده → yet؛ دیگه انجام شده → already؛ تازه → just
 
-## مثال‌های روزمره
+---
 
-- **I'm still working.** — هنوز کار می‌کنم.
-- **I haven't eaten yet.** — هنوز غذا نخورده‌ام.
-- **I've already eaten.** — دیگه غذا خورده‌ام.
-- **I've just arrived.** — تازه رسیده‌ام.
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
-
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
-
-## تمرین زنده
-
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
-
-## Deep dive — STILL (2026-10-11)
+`verb + now / yet • have + just/already + V3`
 
 ### Persian mnemonic
 
@@ -36,6 +25,17 @@
 | Continuous | subject + be + still + V-ing | I'm still waiting. |
 | Modal | subject + modal + still + V1 | I can still help. |
 | Negative perfect | subject + still + haven't/hasn't + V3 | I still haven't finished. |
+
+---
+
+## ۳. مثال‌ها بر اساس کاربرد
+
+### ادامه و تازگی
+
+- هنوز کار می‌کنم. / `I'm still working.`
+- هنوز غذا نخورده‌ام. / `I haven't eaten yet.`
+- دیگه غذا خورده‌ام. / `I've already eaten.`
+- تازه رسیده‌ام. / `I've just arrived.`
 
 ### Everyday examples
 
@@ -58,27 +58,33 @@
 | I was still working. | هنوز داشتم کار می‌کردم. |
 | I'll still be here tomorrow. | فردا هم هنوز اینجا خواهم بود. |
 
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«الان مشغول کارم» / `I'm working now.` اکنون را مشخص می‌کند. «هنوز مشغولم» ادامه از قبل را هم می‌رساند. «تا حالا تمام کرده‌ای؟» / `Have you finished yet?`
+
 ### STILL vs YET vs ALREADY
 
-- **I'm still working.** — هنوز دارم کار می‌کنم؛ ادامهٔ فعالیت.
-- **I haven't finished yet.** — هنوز تمام نکرده‌ام؛ رویداد تکمیل هنوز رخ نداده.
-- **I still haven't finished.** — هنوز هم تمام نکرده‌ام؛ تأکید روی ادامهٔ انجام‌نشدن.
-- **I've already finished.** — دیگه تمام کرده‌ام.
+- هنوز دارم کار می‌کنم؛ ادامهٔ فعالیت. / `I'm still working.`
+- هنوز تمام نکرده‌ام؛ رویداد تکمیل هنوز رخ نداده. / `I haven't finished yet.`
+- هنوز هم تمام نکرده‌ام؛ تأکید روی ادامهٔ انجام‌نشدن. / `I still haven't finished.`
+- دیگه تمام کرده‌ام. / `I've already finished.`
 
 ### Opposite: NO LONGER / ANYMORE
 
-- **I still work here.** — هنوز اینجا کار می‌کنم.
-- **I don't work here anymore.** — دیگه اینجا کار نمی‌کنم.
-- **I no longer work here.** — دیگر اینجا کار نمی‌کنم (رسمی‌تر).
+- هنوز اینجا کار می‌کنم. / `I still work here.`
+- دیگه اینجا کار نمی‌کنم. / `I don't work here anymore.`
+- دیگر اینجا کار نمی‌کنم (رسمی‌تر). / `I no longer work here.`
 
 ### Common mistakes
 
-- ❌ I am working still now. → Prefer **I'm still working.**
-- ❌ I still am work. → **I'm still working.**
-- ❌ I haven't still finished. → Prefer **I still haven't finished.** or **I haven't finished yet.**
+- ! نکته برای بیان تداوم، به‌جای `I am working still now.` طبیعی‌تر است بگویی `I'm still working.`
+- ✘ نادرست `I still am work.` فعل استمراری بعد از فعل کمکی شکل ing می‌خواهد. ✔ درست `I'm still working.`
+- ! نکته به‌جای `I haven't still finished.` برای تأکید یا گزارش ساده بگو `I still haven't finished.` or `I haven't finished yet.`
 
-### Five-second recap
+---
 
-> هنوز ادامه دارد → STILL؛ هنوز اتفاق نیفتاده → NOT YET؛ هنوز هم اتفاق نیفتاده → STILL NOT؛ دیگر نه → NOT ANYMORE.
+## ۵. تصمیم پنج‌ثانیه‌ای
 
-Interactive exercises are generated live by the trainer; they are not saved in GitHub.
+هنوز ادامه دارد → STILL؛ هنوز اتفاق نیفتاده → NOT YET؛ هنوز هم اتفاق نیفتاده → STILL NOT؛ دیگر نه → NOT ANYMORE.

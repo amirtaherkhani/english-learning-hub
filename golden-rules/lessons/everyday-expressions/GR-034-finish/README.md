@@ -1,22 +1,36 @@
 # GR-034 — FINISH ALTERNATIVES
 
-**Category:** everyday-expressions
+`Category:` everyday-expressions
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> کار → finish/done؛ رویداد → over؛ موجودی → run out؛ باتری → died؛ اعتبار → expire
+کار → finish/done؛ رویداد → over؛ موجودی → run out؛ باتری → died؛ اعتبار → expire
 
-## مثال‌های روزمره
+---
 
-- **My phone died.** — شارژ گوشیم تمام شد.
-- **The class is over.** — کلاس تمام شد.
-- **We're out of milk.** — شیر نداریم.
-- **I've finished my work.** — کارم را تمام کرده‌ام.
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
+`finish + noun / V-ing • be done • be over • run out of + noun`
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+---
 
-## تمرین زنده
+## ۳. مثال‌ها بر اساس کاربرد
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+### پایان و اتمام موجودی
+
+- شارژ گوشیم تمام شد. / `My phone died.`
+- کلاس تمام شد. / `The class is over.`
+- شیر نداریم. / `We're out of milk.`
+- کارم را تمام کرده‌ام. / `I've finished my work.`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«شیرمان تمام شد» / `We ran out of milk.` رویداد است. `We're out of milk.` وضعیت فعلی است. «اعتبار کارتم تمام شد» / `My card expired.`
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+کار → finish/done؛ رویداد → over؛ موجودی → run out؛ باتری → died؛ اعتبار → expire

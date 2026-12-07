@@ -1,22 +1,36 @@
 # GR-033 — THINK / THOUGHT
 
-**Category:** everyday-expressions
+`Category:` everyday-expressions
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> think → thought → thought؛ فکر می‌کردم → I thought؛ در حال بررسی → I'm thinking
+think → thought → thought؛ فکر می‌کردم → I thought؛ در حال بررسی → I'm thinking
 
-## مثال‌های روزمره
+---
 
-- **I think you're right.** — فکر می‌کنم حق با توست.
-- **I thought you knew.** — فکر می‌کردم می‌دانستی.
-- **I'm thinking about it.** — دارم بهش فکر می‌کنم.
-- **Let me think it over.** — بگذار خوب بررسی کنم.
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
+`think (that) + clause • be thinking about + noun`
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+---
 
-## تمرین زنده
+## ۳. مثال‌ها بر اساس کاربرد
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+### نظر و بررسی
+
+- فکر می‌کنم حق با توست. / `I think you're right.`
+- فکر می‌کردم می‌دانستی. / `I thought you knew.`
+- دارم بهش فکر می‌کنم. / `I'm thinking about it.`
+- بگذار خوب بررسی کنم. / `Let me think it over.`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«به نظرم خوبه» / `I think it's good.` نظر فعلی است. برای فرایند بررسی، استمراری طبیعی است. در `think it over` ضمیر وسط می‌آید.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+think → thought → thought؛ فکر می‌کردم → I thought؛ در حال بررسی → I'm thinking

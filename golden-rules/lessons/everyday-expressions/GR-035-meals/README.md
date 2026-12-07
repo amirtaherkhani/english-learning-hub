@@ -1,22 +1,36 @@
 # GR-035 — BREAKFAST / LUNCH / DINNER
 
-**Category:** everyday-expressions
+`Category:` everyday-expressions
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> وعدهٔ غذایی → have breakfast/lunch/dinner؛ غذای مشخص → eat؛ برای وعده → for
+وعدهٔ غذایی → have breakfast/lunch/dinner؛ غذای مشخص → eat یا have؛ برای وعده → for
 
-## مثال‌های روزمره
+---
 
-- **I had breakfast.** — صبحانه خوردم.
-- **Have you had lunch?** — ناهار خورده‌ای؟
-- **I eat eggs for breakfast.** — برای صبحانه تخم‌مرغ می‌خورم.
-- **What are we having for dinner?** — برای شام چی داریم؟
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
+`have / eat + meal • have / eat + food + for + meal`
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+---
 
-## تمرین زنده
+## ۳. مثال‌ها بر اساس کاربرد
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+### وعده و نوع غذا
+
+- صبحانه خوردم. / `I had breakfast.`
+- ناهار خورده‌ای؟ / `Have you had lunch?`
+- برای صبحانه تخم‌مرغ می‌خورم. / `I eat eggs for breakfast.`
+- برای شام چی داریم؟ / `What are we having for dinner?`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«صبحانه خوردم» / `I ate breakfast.` هم طبیعی است. برای نوع غذا هم می‌توان گفت «صبحانه تخم‌مرغ خوردم» / `I had eggs for breakfast.`
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+وعدهٔ غذایی → have breakfast/lunch/dinner؛ غذای مشخص → eat یا have؛ برای وعده → for

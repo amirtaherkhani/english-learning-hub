@@ -1,20 +1,36 @@
 # GR-039 — COULD YOU / PLEASE
 
-**Category:** modal-verbs
+`Category:` modal-verbs
 
-## قانون طلایی و کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> درخواست مؤدبانه → Could you + V1?؛ please اختیاری؛ send me X یا send X to me
+درخواست مؤدبانه → Could you + V1?؛ please اختیاری؛ send me X یا send X to me
 
-## مثال‌های واقعی
+---
 
-- **Could you send me the report?** — می‌شود گزارش را بفرستی؟
-- **Could you please help?** — می‌شود لطفاً کمک کنی؟
-- **Could you send it to me?** — می‌شود آن را برایم بفرستی؟
-- **Could you explain it?** — می‌شود توضیح بدهی؟
+## ۲. فرمول و جایگاه
 
-## نکات
+`Could you (please) + V1?`
 
-- فعل کمکی و ساختار جمله تعیین می‌کنند فعل اصلی V1، V2، V3 یا V-ing باشد.
-- مثال‌ها را در بافت روزمره یاد بگیر؛ معادل‌های فارسی همیشه یک‌به‌یک نیستند.
-- سؤال‌ها و نتایج تمرین صرفاً در چت ساخته و نمایش داده می‌شوند.
+---
+
+## ۳. مثال‌ها بر اساس کاربرد
+
+### درخواست و گیرنده
+
+- می‌شود گزارش را بفرستی؟ / `Could you send me the report?`
+- می‌شود لطفاً کمک کنی؟ / `Could you please help?`
+- می‌شود آن را برایم بفرستی؟ / `Could you send it to me?`
+- می‌شود توضیح بدهی؟ / `Could you explain it?`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+«می‌شه برایم توضیحش بدهی؟» / `Could you explain it to me?` الگوی دو مفعولی `send` را به `explain` تعمیم نده.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+درخواست مؤدبانه → Could you + V1?؛ please اختیاری؛ send me X یا send X to me

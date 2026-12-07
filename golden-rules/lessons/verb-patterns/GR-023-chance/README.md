@@ -1,22 +1,36 @@
 # GR-023 — GET A CHANCE TO
 
-**Category:** verb-patterns
+`Category:` verb-patterns
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> فرصت پیش نیامد → didn't get a chance to + V1؛ کار عقب افتاد → didn't get around to + V-ing
+فرصت پیش نیامد → didn't get a chance to + V1؛ کار عقب افتاد → didn't get around to + V-ing
 
-## مثال‌های روزمره
+---
 
-- **I didn't get a chance to call.** — فرصت تماس پیدا نکردم.
-- **I had a chance to leave.** — فرصت رفتن داشتم.
-- **Did you get a chance to look?** — فرصت کردی نگاه کنی؟
-- **I'll call when I get a chance.** — وقتی فرصت کنم زنگ می‌زنم.
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
+`get / have a chance to + V1`
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+---
 
-## تمرین زنده
+## ۳. مثال‌ها بر اساس کاربرد
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+### داشتن فرصت
+
+- فرصت تماس پیدا نکردم. / `I didn't get a chance to call.`
+- فرصت رفتن داشتم. / `I had a chance to leave.`
+- فرصت کردی نگاه کنی؟ / `Did you get a chance to look?`
+- وقتی فرصت کنم زنگ می‌زنم. / `I'll call when I get a chance.`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+داشتن فرصت انجام کار را تضمین نمی‌کند. «بالاخره رسیدم زنگ بزنم» / `I finally got around to calling.` انجام تماس را می‌رساند.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+فرصت پیش نیامد → didn't get a chance to + V1؛ کار عقب افتاد → didn't get around to + V-ing

@@ -1,29 +1,37 @@
 # GR-017 — GET USED TO
 
-- **Category:** verb-patterns
-- **Level:** A2–B1 (indicative)
+- `Category:` verb-patterns
+- `Level:` A2–B1 (indicative)
 
-## قانون طلایی و کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> دارم عادت می‌کنم → getting used to؛ عادت کردم → got used to
+دارم عادت می‌کنم → getting used to؛ عادت کردم → got used to
 
-## فرمول
+---
+
+## ۲. فرمول و جایگاه
 
 `get/got/getting used to+V-ing/noun`
 
-## مثال‌های واقعی
+---
 
-- **I'm getting used to the weather.** — دارم به هوا عادت می‌کنم.
-- **I got used to working early.** — به صبح‌کاری عادت کردم.
-- **I'll get used to it.** — بهش عادت می‌کنم.
-- **I haven't gotten used to it yet.** — هنوز عادت نکرده‌ام.
+## ۳. مثال‌ها بر اساس کاربرد
 
-## دام‌ها و نکات
+### روند و نتیجه
 
-- ترجمهٔ کلمه‌به‌کلمهٔ فارسی همیشه ساختار طبیعی انگلیسی نمی‌دهد.
-- زمان فعل و شکل V1/V2/V3 را با توجه به ساختار کامل جمله بررسی کن.
-- هنگام کاربردهای نزدیک، معنی دقیق و بافت جمله را ملاک قرار بده.
+- دارم به هوا عادت می‌کنم. / `I'm getting used to the weather.`
+- به صبح‌کاری عادت کردم. / `I got used to working early.`
+- بهش عادت می‌کنم. / `I'll get used to it.`
+- هنوز عادت نکرده‌ام. / `I haven't gotten used to it yet.`
 
-## تمرین
+---
 
-تمرین‌ها توسط Golden Rules English Trainer به‌صورت زنده تولید می‌شوند؛ سؤال‌ها، پاسخ‌ها و نمرات در مخزن ذخیره نمی‌شوند.
+## ۴. تفاوت‌ها و دام‌ها
+
+«بهش عادت دارم» / `I'm used to it.` وضعیت فعلی را می‌گوید. برای روند، `get` را صرف کن. شکل سوم آن در این معنا در آمریکا `gotten` و در بریتانیا معمولاً `got` است.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+دارم عادت می‌کنم → getting used to؛ عادت کردم → got used to

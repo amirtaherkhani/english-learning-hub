@@ -1,22 +1,36 @@
 # GR-022 — GET AROUND TO
 
-**Category:** verb-patterns
+`Category:` verb-patterns
 
-## قانون طلایی — کد فارسی
+## ۱. نشانهٔ فارسی و منظور
 
-> نرسیدم کاری را انجام دهم → didn't get around to + V-ing
+نرسیدم کاری را انجام دهم → didn't get around to + V-ing
 
-## مثال‌های روزمره
+---
 
-- **I didn't get around to calling.** — نرسیدم زنگ بزنم.
-- **I haven't gotten around to it yet.** — هنوز نرسیده‌ام.
-- **I finally got around to cleaning.** — بالاخره فرصت کردم تمیز کنم.
-- **Did you get around to replying?** — فرصت کردی جواب بدهی؟
+## ۲. فرمول و جایگاه
 
-## نکتهٔ ساختاری
+`get around to + noun / V-ing`
 
-ساختار فعل و حرف اضافه را با هم حفظ کن. شکل V1/V2/V3 و تفاوت میان معنی لغوی، اصطلاحی و زمان دستوری را از متن تشخیص بده. برای سؤال و منفی، از فعل کمکی مناسب استفاده کن.
+---
 
-## تمرین زنده
+## ۳. مثال‌ها بر اساس کاربرد
 
-تمرین، پاسخ و نمره در مخزن ذخیره نمی‌شوند؛ Skill مربوطه آن‌ها را داخل چت تولید می‌کند.
+### فرصت و تأخیر
+
+- نرسیدم زنگ بزنم. / `I didn't get around to calling.`
+- هنوز نرسیده‌ام. / `I haven't gotten around to it yet.`
+- بالاخره فرصت کردم تمیز کنم. / `I finally got around to cleaning.`
+- فرصت کردی جواب بدهی؟ / `Did you get around to replying?`
+
+---
+
+## ۴. تفاوت‌ها و دام‌ها
+
+در این اصطلاح `to` حرف اضافه است. «فرصت تماس نداشتم» / `I didn't get a chance to call.` روی نبود فرصت تأکید دارد.
+
+---
+
+## ۵. تصمیم پنج‌ثانیه‌ای
+
+نرسیدم کاری را انجام دهم → didn't get around to + V-ing
