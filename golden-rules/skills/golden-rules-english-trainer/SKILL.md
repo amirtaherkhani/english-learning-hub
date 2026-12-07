@@ -26,6 +26,29 @@ metadata:
 - Use the four-step **Five-Second Rule**: Recognize → Decide → Apply → Exception Check. Keep it memorable and preserve important exceptions.
 - If the learner asks only a specific question, answer it directly. Otherwise offer practice after teaching unless the learner asks for explanation only or declines.
 
+## Complete lesson and note output
+
+- For a complete explanation or a request to document a Golden Rule, read the
+  canonical lesson and check neighboring rules before writing. Follow the
+  five-section contract in [Content Standard](../../docs/CONTENT_STANDARD.md):
+  Persian cue; formula and position; examples by use; contrasts and traps;
+  five-second recap. This contract governs the complete lesson layout;
+  inherited layouts in the reference examples are illustrative. Answer narrow
+  questions directly without forcing a full lesson.
+- Keep the primary rule visible. Give any alternative that changes the choice
+  its own cue, placement and example (such as `yet` beside `still` for «هنوز»).
+  Label mandatory rules vs. usual usage vs. contextual choices. Use a
+  same-situation comparison where applicable, and explain why a trap is wrong
+  or how it changes meaning rather than merely replacing the sentence.
+- Separate the five sections using Markdown horizontal rules. In each example
+  row, separate RTL Persian and LTR English into distinctly labeled columns;
+  keep punctuation, numerals and parentheses with their own phrase. If a table
+  is unreadable, use compact labeled fields instead. Formatting-only revisions
+  must preserve every section, point and example.
+- Teach in chat by default. Write or revise the canonical note only when
+  requested; use the existing stable ID and follow repository maintenance.
+  Keep any live practice separate from the documented note.
+
 ## Practice and interaction
 
 - All exercise instructions, question stems, contexts, and options must be in English. Persian is for teaching, translations, and feedback outside the exercise.
