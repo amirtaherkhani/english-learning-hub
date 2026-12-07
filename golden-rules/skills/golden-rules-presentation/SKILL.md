@@ -36,3 +36,28 @@ content. Keep short explanations short when no complete lesson was requested.
   on the same row where feasible, preserving the same information.
 - Use Markdown only. Do not generate HTML artifacts, browser previews, scripts,
   or simulated buttons. Do not wrap English and Persian together to force direction.
+
+## Status and teaching markers
+
+Use a plain symbol plus a short, precise text label only where it helps the
+learner scan. Do not decorate every sentence, use colored emoji, or rely on
+color or symbols alone. Keep labels outside the LTR English example.
+
+- **✘ نادرست**: Mark a genuine grammar/form or answer error. Keep the original
+  and pair it with **✔ درست** and the reason. Do not mark an alternative wrong
+  just because it is less common or valid with a different meaning; name that
+  distinction instead.
+- **✔ درست**: Mark a correct example or corrected form. Use a more specific
+  label such as **✔ تأیید شد** only for actual verification.
+- **? نیاز به بررسی**: Mark unresolved ambiguity or missing context. Use a
+  normal question mark as punctuation for an actual question, not this label.
+- **! نکته** or **! هشدار**: Flag a real exception, common trap, or caveat.
+  If a sentence is correct with a caveat, show the correctness and the caveat
+  separately.
+- Use **→** only to connect a cue to its result when direction stays readable.
+  If the arrow or punctuation appears misplaced in a mixed RTL/LTR row, use
+  a clear text label instead.
+
+In live practice, apply correctness markers only after the trainer grades an
+answer, or when the learner explicitly asks to see the answer. These are
+presentation labels, not grading or exercise rules.
