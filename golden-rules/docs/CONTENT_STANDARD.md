@@ -30,8 +30,9 @@ as a rule.
 
 Give at least four natural Persian–English examples for a complete lesson.
 Group them by situation, meaning or time; use everyday and work contexts when
-useful. Put each Persian meaning and English example in separate columns of
-the same row when readable. Where forms compete, include a contrastive pair
+useful. Keep each Persian meaning and English example clearly separated and
+paired. Use separate table columns if side-by-side comparison adds clarity;
+otherwise use compact labeled rows or bullets. Where forms compete, include a contrastive pair
 in the same situation. Change only the target construction and any necessary
 grammar so the effect on meaning or tone is clear.
 
