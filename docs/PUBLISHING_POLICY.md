@@ -16,7 +16,7 @@ This policy applies to all modules in this repository.
 - **Do not commit or push a book lesson until both conditions are satisfied:** (1) the lesson is complete, and (2) the user has explicitly approved that lesson for publication.
 - Once both conditions are satisfied, commit and push the approved lesson promptly, along with its index/metadata updates.
 - Approval is per lesson/unit; approval of a repository structure or book edition is not approval of all future book lessons.
-- Respect edition-specific paths (for example `grammar-in-use/basic/edition-04/lessons/unit-001/`) and avoid reproducing copyrighted textbook content without appropriate rights.
+- Respect edition-specific paths (for example `grammar-in-use/basic/edition-04/01/`) and avoid reproducing copyrighted textbook content without appropriate rights.
 
 ## Exclusions
 

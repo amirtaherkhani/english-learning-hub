@@ -1,3 +1,3 @@
 # Basic Grammar in Use — Edition 04
 
-Edition-scoped workspace for future original learning notes. `lessons/` contains unit folders when authorized; `skills/` contains book-specific skills; `docs/` contains metadata and index. `vocabulary/` and `practice/` are reserved and documentation-only. No copyrighted book pages or exercise solutions have been imported.
+Keep units directly under this edition directory: `01/`, `02/`, and so on. Add remaining numbered directories as units are prepared. Keep each unit’s notes and permitted image assets together in its own folder. Do not commit learner answers, scores, or unapproved lesson material.
