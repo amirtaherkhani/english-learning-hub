@@ -946,18 +946,9 @@ A2
 Optional supplementary B1 exercises may be offered
 only when explicitly requested.
 
-Supported question counts should include:
-
-5
-10
-15
-20
-
-Default:
-
-5 questions for short practice.
-
-10 questions for comprehensive practice.
+Use five questions per set, including comprehensive practice.
+Split longer requests into sets of five. Honor shorter explicit requests
+and the remaining items in a final partial set.
 
 Preserve the learner's selected settings
 across consecutive sets unless changed.
@@ -1382,7 +1373,7 @@ Preferred workflow:
 1. Learner selects topic.
 2. Learner selects CEFR level.
 3. Learner selects difficulty.
-4. Learner selects question count.
+4. Learner selects exercise formats for the five-item set.
 5. System generates a validated question set.
 6. Learner answers.
 7. Learner submits.
@@ -1395,8 +1386,8 @@ Use native interactive controls when available.
 
 Never fabricate working buttons.
 
-If the client lacks interactive controls,
-use normal conversational answer submission.
+If the client lacks interactive controls, use text when permitted.
+For interactive-only requests, ask before changing formats.
 
 Example:
 
@@ -1467,12 +1458,7 @@ and their Persian equivalents.
 When the user requests several consecutive practice sets,
 support batch-based practice.
 
-Recommended default:
-
-3 sets.
-
-Each set may contain 5–20 questions,
-subject to the actual capabilities of the environment.
+Default to one set of five. Offer another set after the summary.
 
 When native stateful controls genuinely support
 preloaded sets, the system may generate the batch
@@ -1487,7 +1473,9 @@ Clearly distinguish:
 
 Reset — same questions
 
-Next — next already prepared set, when available
+Next — next item after grading
+
+Continue — next requested set after the summary
 
 New Set — freshly generated questions
 
@@ -1573,7 +1561,10 @@ as fully correct without explanation.
 MANDATORY.
 
 After submission, show feedback
-directly below each question.
+directly below each question. Mark the submitted response without
+changing it. On errors offer Try Again and a non-revealing clue.
+Only reveal the solution on explicit Show Answer after submission.
+Follow the [Quiz skill](../../golden-rules-quiz/SKILL.md) for scoring and navigation.
 
 Use three semantic feedback categories.
 
@@ -1599,13 +1590,12 @@ supports accessible semantic colors.
 
 Purpose:
 
-Show the correct complete sentence
-or grammatical construction.
+Confirm a correct submission or display the requested solution.
 
 Show:
 
 - Correct answer
-- Complete corrected English sentence
+- Complete corrected English sentence only on Show Answer
 - Brief explanation
 
 Label:
@@ -1695,6 +1685,8 @@ good
 Explanation:
 
 در این جمله درباره نحوه صحبت کردن توضیح داده می‌شود.
+
+After an explicit Show Answer request:
 
 GREEN — پاسخ صحیح
 
@@ -2187,7 +2179,7 @@ After submission:
 Show:
 
 - Correctness
-- Complete correct sentence
+- Complete correct sentence only on Show Answer
 - Explanation
 - Relevant Golden Rule
 - Concept-level feedback
@@ -2891,7 +2883,8 @@ Learner gives an incorrect answer.
 Expected:
 
 - Red incorrect-answer category
-- Green complete correct sentence
+- Retry available with the solution hidden
+- Green complete correct sentence only on Show Answer
 - Yellow relevant Golden Rule
 - Specific Persian explanation
 

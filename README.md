@@ -13,9 +13,9 @@ The [Golden Rules Trainer](golden-rules/skills/golden-rules-english-trainer/SKIL
 
 In Codex, ask for `Quiz GR-025`. In a ChatGPT conversation with GitHub access, start with this request.
 
-> Read and follow golden-rules/skills/golden-rules-quiz/SKILL.md from amirtaherkhani/english-learning-hub on main. Quiz GR-025 on still vs. yet at A2. Give one multiple-choice item, then one typed sentence. Use native interactive controls only. Give brief Persian feedback after each submission.
+> Read and follow golden-rules/skills/golden-rules-quiz/SKILL.md from amirtaherkhani/english-learning-hub on main. Quiz GR-025 on still vs. yet at A2. Give five varied exercises, including multiple choice and typed sentences. Use native interactive controls only. Give brief Persian feedback after each submission.
 
-Use `New Set` for fresh items or `Reset` to repeat the current set.
+Choose level, difficulty and format in `Settings`. Each set has five exercises. Use `Try Again` after a mistake, `Show Answer` for the solution, `New Set` for fresh items or `Reset` to repeat the current set.
 
 ## AI project instructions
 

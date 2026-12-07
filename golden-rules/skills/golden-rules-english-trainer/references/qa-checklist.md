@@ -41,7 +41,8 @@ Run this review before presenting a Golden Rule lesson or exercise.
 - [ ] Hints do not reveal the answer prematurely.
 - [ ] Progressive hints move from clue to rule to narrowed choices when used.
 - [ ] Feedback uses red/green/yellow symbols plus text, not color alone.
-- [ ] Every wrong answer includes the correction and a rule tailored to that error.
+- [ ] A wrong answer keeps the original input, shows ✘ نادرست with a relevant clue and hides the correction until Show Answer.
+- [ ] A retry or repeated submission cannot double-count an item. Each normal set contains five exercises.
 - [ ] Valid alternatives and partial answers are classified accurately.
 - [ ] Valid alternatives are accepted and explained.
 - [ ] Mastery claims are evidence-based; untested concepts remain untested.
