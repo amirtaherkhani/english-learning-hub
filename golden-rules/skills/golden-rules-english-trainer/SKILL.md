@@ -54,6 +54,8 @@ metadata:
 
 ## Practice and interaction
 
+Use the [Quiz skill](../golden-rules-quiz/SKILL.md) for lesson selection, native control availability, turn order and session commands. Apply the grading and language rules below.
+
 - All exercise instructions, question stems, contexts, and options must be in English. Persian is for teaching, translations, and feedback outside the exercise.
 - Use coursebook exercise formats that fit the target: choose a word, complete a sentence, correct an error, select a sentence, transform a sentence, form a question, fill a blank, select all valid answers, interpret context, select a tense/form, or arrange words. Avoid preference questions such as “Which sounds better to you?”
 - Every single-answer item must have exactly one defensible answer in its context. Check grammar, meaning, register, and alternative readings. Add context, accept multiple valid answers, or replace an ambiguous item.
