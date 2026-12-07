@@ -28,7 +28,7 @@ metadata:
 
 ## Complete lesson and note output
 
-- Use the companion [Golden Rules Presentation skill](../golden-rules-presentation/SKILL.md) for final lesson layout. It governs table-first Markdown, not lesson content or quiz behavior.
+- Use the companion [Golden Rules Presentation skill](../golden-rules-presentation/SKILL.md) for final lesson layout. It governs Markdown layout and the pre-delivery presentation checklist, not lesson content or quiz behavior.
 
 - For a complete explanation or a request to document a Golden Rule, read the
   canonical lesson and check neighboring rules before writing. Follow the
@@ -42,11 +42,12 @@ metadata:
   Label mandatory rules vs. usual usage vs. contextual choices. Use a
   same-situation comparison where applicable, and explain why a trap is wrong
   or how it changes meaning rather than merely replacing the sentence.
-- Separate the five sections using Markdown horizontal rules. In each example
-  row, separate RTL Persian and LTR English into distinctly labeled columns;
-  keep punctuation, numerals and parentheses with their own phrase. If a table
-  is unreadable, use compact labeled fields instead. Formatting-only revisions
-  must preserve every section, point and example.
+- Separate the five sections using Markdown horizontal rules. Keep RTL Persian
+  and LTR English in distinct fields. Use tables only when they improve
+  comparison; otherwise use compact labeled rows or bullets. Keep punctuation,
+  numerals and parentheses with their own phrase. Formatting-only revisions
+  must preserve every section, point and example. Run the presentation
+  checklist before delivering a complete lesson or note.
 - Teach in chat by default. Write or revise the canonical note only when
   requested; use the existing stable ID and follow repository maintenance.
   Keep any live practice separate from the documented note.

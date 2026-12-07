@@ -12,17 +12,18 @@ rule, qualification, exception, example, translation, and reference. Compare
 the result against the source; do not silently shorten, replace, or merge away
 content. Keep short explanations short when no complete lesson was requested.
 
-## Default: table-first Markdown
+## Fixed structure, flexible Markdown
 
 - Use one H1 for a complete standalone lesson and five H2 sections in order:
   Persian cue; formula and position; examples by use; contrasts and traps;
   five-second recap. Put a real Markdown thematic break (`---`, with a blank
   line on both sides) between sections, not between example lines. Use H3
   only for useful subdivisions. Leave the explanation outside a giant code block.
-- Use short tables for formulas, matched Persian–English examples, and direct
-  contrasts. Use one row per example or comparison, with separate Persian and
-  English cells on the same row. Keep headers short and split an unwieldy
-  table by topic without dropping rows. Escape literal pipes in cells.
+- Use a short table only if aligned cells make the comparison easier to scan.
+  Otherwise use bullets or compact labeled rows for formulas and examples.
+  Keep each Persian meaning paired with its English example, in separate cells
+  or fields on the same row where feasible. Keep headers short, split wide
+  tables by topic without dropping rows, and escape literal pipes in cells.
 - Use bold sparingly for decision cues. Use inline code for English forms and
   formulas and, when it stays readable, English examples. Use brief lists for
   condition-to-choice summaries. Use visible labels such as «قاعدهٔ الزامی»،
@@ -36,6 +37,25 @@ content. Keep short explanations short when no complete lesson was requested.
   on the same row where feasible, preserving the same information.
 - Use Markdown only. Do not generate HTML artifacts, browser previews, scripts,
   or simulated buttons. Do not wrap English and Persian together to force direction.
+
+## Reference layouts
+
+Use [the two reference layouts](references/lesson-layouts.md) when choosing
+which sections benefit from tables. Follow their layout decisions, not their
+topic-specific wording; keep all five sections in order.
+
+## Before delivery
+
+- Confirm the five sections appear in order with four dividers. For a
+  formatting-only edit, compare against the source and retain every substantive
+  rule, qualifier, example, translation, and reference.
+- Check that the Persian cue leads to the intended English choice, including
+  nearby forms that change the answer. Distinguish mandatory grammar from
+  common usage and contextual preferences. Explain why an error is wrong,
+  and do not call a valid alternative wrong.
+- Check that each table earns its place and the Persian/English pairing,
+  punctuation, and direction stay clear. Claim rendered RTL/LTR verification
+  only after actually inspecting the target renderer.
 
 ## Status and teaching markers
 
