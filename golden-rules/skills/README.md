@@ -1,3 +1,8 @@
 # Golden Rules skills
 
-Skills used specifically for the Golden Rules curriculum. The active trainer is [`golden-rules-english-trainer/`](golden-rules-english-trainer/). Its canonical files stay in this module; `.agents/skills/golden-rules-english-trainer` links to it so Codex can discover the skill at repository scope.
+Canonical skills for this curriculum:
+
+- [English Trainer](golden-rules-english-trainer/SKILL.md) teaches and documents grammar and handles practice.
+- [Presentation](golden-rules-presentation/SKILL.md) formats lessons and notes in bilingual Markdown, with optional HTML browser preview.
+
+The matching links in `.agents/skills/` make both skills discoverable within this repository.
