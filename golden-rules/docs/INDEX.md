@@ -15,6 +15,7 @@ Stable identifiers must never change when a lesson moves between categories.
 - [GR-038 — آینده کامل](../lessons/tenses/GR-038-future-perfect/README.md)
 - [GR-040 — افعال بی‌قاعده](../lessons/tenses/GR-040-irregular/README.md)
 - [GR-042 — ساختارهای has been](../lessons/tenses/GR-042-been-structures/README.md)
+- [GR-056 — Stative Verbs](../lessons/tenses/GR-056-stative-verbs/README.md)
 
 ## modal-verbs
 
